@@ -103,6 +103,12 @@ def main():
     train_interval = 60  # Train the model every 60 seconds
     last_trained_time = time.time()
 
+
+// test comment for screenshot
+
+
+
+
     while True:
         # Collect and save new data
         data = read_from_serial()
